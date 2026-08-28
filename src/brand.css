@@ -1,0 +1,1 @@
+.brand-form{margin:38px 0;padding:34px;background:#fffdf9;border:1px solid #ead8cf;border-radius:20px;display:grid;grid-template-columns:.7fr 1.3fr;gap:42px}.brand-form h2{font-size:34px}.brand-form form{display:grid;gap:15px}.brand-form input[type=color]{height:43px;padding:5px;cursor:pointer}@media(max-width:760px){.brand-form{grid-template-columns:1fr;padding:24px;gap:25px}}
